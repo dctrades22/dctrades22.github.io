@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flint River Pressure Washing Sample Site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-banner {
+        padding: 8px var(--gutter);
+        text-align: center;
+        font: var(--type-caption);
+        color: var(--text-secondary);
+        background: var(--fill-tertiary);
+        border-bottom: 1px solid var(--stroke-secondary);
+      }
+      .x-form {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 22px 24px;
+        border-radius: var(--r-m);
+        background: var(--fill-tertiary);
+        max-width: 720px;
+      }
+      @media (min-width: 761px) {
+        .x-form { grid-template-columns: 1fr 1fr; }
+        .x-field--wide { grid-column: 1 / -1; }
+      }
+      .x-field { display: flex; flex-direction: column; gap: 6px; }
+      .x-field label { font: var(--type-label); color: var(--text-primary); }
+      .x-field input,
+      .x-field select,
+      .x-field textarea {
+        font: var(--type-body);
+        color: var(--text-primary);
+        background: var(--fill-primary-on);
+        border: 1px solid var(--stroke-primary);
+        border-radius: var(--r-s);
+        min-height: var(--tap);
+        padding: 10px 12px;
+        width: 100%;
+      }
+      .x-field textarea { min-height: 96px; resize: vertical; }
+      .x-field input:focus,
+      .x-field select:focus,
+      .x-field textarea:focus { outline: 2px solid var(--text-primary); outline-offset: 1px; }
+      .x-check { display: flex; align-items: center; gap: 10px; min-height: var(--tap); font: var(--type-body); }
+      .x-check input { width: 20px; height: 20px; accent-color: var(--fill-primary); }
+      .x-error { font: var(--type-small); font-weight: var(--weight-medium); color: var(--text-primary); border-left: 3px solid var(--fill-system-red); padding-left: 10px; }
+      .x-submit {
+        min-height: var(--tap);
+        padding: 0 22px;
+        border: 0;
+        border-radius: var(--r-pill);
+        background: var(--fill-primary);
+        color: var(--text-primary-on);
+        font: var(--type-body);
+        font-weight: var(--weight-medium);
+        cursor: pointer;
+        justify-self: start;
+      }
+      .x-thanks {
+        max-width: 720px;
+        padding: 22px 24px;
+        border-radius: var(--r-m);
+        background: var(--fill-tertiary);
+      }
+      .x-thanks h3 { font: var(--type-heading); margin-bottom: 6px; }
+      .x-sticky { display: none; }
+      @media (max-width: 599px) {
+        .x-sticky {
+          display: flex;
+          position: fixed;
+          left: var(--gutter);
+          right: var(--gutter);
+          bottom: 16px;
+          z-index: 50;
+          gap: 8px;
+        }
+        .x-sticky a {
+          flex: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          min-height: 48px;
+          border-radius: var(--r-pill);
+          font: var(--type-body);
+          font-weight: var(--weight-medium);
+          text-decoration: none;
+          box-shadow: var(--hark-shadow);
+        }
+        .x-sticky__main { background: var(--fill-primary); color: var(--text-primary-on); }
+        .x-sticky__call {
+          background: var(--mat-agent);
+          color: var(--text-primary);
+          border: 1px solid var(--stroke-primary);
+          backdrop-filter: var(--hark-blur);
+          -webkit-backdrop-filter: var(--hark-blur);
+        }
+        .foot { padding-bottom: 88px; }
+      }
+    </style>
+  </head>
+  <body>
+    <p class="x-banner" role="note">Sample project — fictional business. Designed by DC Lifestyle.</p>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="hero_washing.jpg" alt="Technician pressure washing a driveway in front of a brick home" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Flint River Pressure Washing</p>
+            <h1>Driveways, siding and decks — clean again by Friday.</h1>
+            <p class="hero__sub">Locally owned (sample) pressure &amp; soft washing serving Albany, Leesburg, and Lee County.</p>
+            <div class="links">
+              <a class="btn" href="#quote">Get a free estimate</a>
+              <a class="btn" href="tel:+12295550142">Call (229) 555-0142</a>
+            </div>
+            <p class="hero__meta">Phone is a placeholder · Mon–Sat 8am–6pm</p>
+          </div>
+          <aside class="callout" aria-label="Next step">
+            <p class="callout__head">Next step</p>
+            <p class="callout__lead"><strong>Send your address or a few photos.</strong> We reply with a flat written quote.</p>
+            <a class="btn" href="#quote">Get a free estimate — reply within 1 business day</a>
+          </aside>
+        </section>
+
+        <section class="section" id="services" data-nav="Services">
+          <div class="head">
+            <p class="head__eyebrow">Services</p>
+            <h2>Flat prices, starting from $99.</h2>
+            <p class="head__sub">Your written quote is set by size and surface — no surprise fees.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Service</th>
+                  <th scope="col">Starting at</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Driveway &amp; sidewalk cleaning</th>
+                  <td class="num">$129</td>
+                </tr>
+                <tr>
+                  <th scope="row">House soft wash <small>Vinyl or brick</small></th>
+                  <td class="num">$249</td>
+                </tr>
+                <tr>
+                  <th scope="row">Deck &amp; fence restore</th>
+                  <td class="num">$179</td>
+                </tr>
+                <tr>
+                  <th scope="row">Roof soft wash</th>
+                  <td class="num">$399</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gutter brightening</th>
+                  <td class="num">$99</td>
+                </tr>
+                <tr>
+                  <th scope="row">Commercial storefronts</th>
+                  <td class="muted">Custom quote</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="head" style="margin-top: 32px">
+            <h2>Every job includes three things.</h2>
+          </div>
+          <ul class="checklist">
+            <li><span class="checklist__item">Pre-rinse plants <small>Beds and shrubs soaked first to protect them</small></span></li>
+            <li><span class="checklist__item">Surface treat <small>The right cleaner and pressure for each surface</small></span></li>
+            <li><span class="checklist__item">Final rinse &amp; walkthrough <small>We check it with you before we leave</small></span></li>
+          </ul>
+        </section>
+
+        <section class="section" id="how" data-nav="How it works">
+          <div class="head">
+            <p class="head__eyebrow">How it works</p>
+            <h2>Four steps, and you pay last.</h2>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Ask</p></div>
+              <div><h3>Send photos or your address</h3><p>Use the form below — it takes about a minute.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Quote</p></div>
+              <div><h3>Get a flat written quote</h3><p>Within 1 business day.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Book</p></div>
+              <div><h3>Pick a date</h3><p>We text a reminder the day before.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">04</p><p class="step__eyebrow">Finish</p></div>
+              <div><h3>Walk the job with us</h3><p>We walk it together before we leave. Pay after you're happy.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="why" data-nav="Why us">
+          <div class="head">
+            <p class="head__eyebrow">Why us</p>
+            <h2>Our policies, on every job.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>Licensed &amp; insured</h3><p>Sample claim — covered on every property we work.</p></div>
+            <div><h3>Gentle on your home</h3><p>Low-pressure soft wash, safe for siding and plants.</p></div>
+            <div><h3>Pet-safe cleaners</h3><p>Biodegradable products, rinsed off before we go.</p></div>
+            <div><h3>Upfront flat pricing</h3><p>The quote is the price. No surprise fees.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="area" data-nav="Area">
+          <div class="head">
+            <p class="head__eyebrow">Service area (sample)</p>
+            <h2>Albany, Leesburg and the towns around them.</h2>
+          </div>
+          <p>
+            <span class="pill">Albany</span> <span class="pill">Leesburg</span> <span class="pill">Putney</span>
+            <span class="pill">Oakfield</span> <span class="pill">Sylvester</span>
+          </p>
+          <p class="fineprint">Outside these towns? Ask in the form — we may still come out.</p>
+        </section>
+
+        <section class="section" id="faq" data-nav="FAQ">
+          <div class="head">
+            <p class="head__eyebrow">FAQ</p>
+            <h2>Quick answers.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>How long does a driveway take?</h3><p>About 2 hours.</p></div>
+            <div><h3>Do I need to be home?</h3><p>No. Just leave an outdoor spigot on.</p></div>
+            <div><h3>Is soft washing safe for my roof?</h3><p>Yes. It's low-pressure.</p></div>
+            <div><h3>How do I pay?</h3><p>Card, cash, or check after the job.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="quote" data-nav="Free estimate">
+          <div class="head">
+            <p class="head__eyebrow">Free estimate</p>
+            <h2>Tell us about the job. We reply within 1 business day.</h2>
+            <p class="head__sub">Prefer to talk? <a class="link" href="tel:+12295550142">Call (229) 555-0142</a> (placeholder).</p>
+          </div>
+          <div class="x-form" id="quote-form" role="form" aria-label="Quote request">
+            <div class="x-field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="x-field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+            </div>
+            <div class="x-field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" />
+            </div>
+            <div class="x-field">
+              <label for="f-address">Address</label>
+              <input id="f-address" name="address" type="text" autocomplete="street-address" />
+            </div>
+            <div class="x-field">
+              <label for="f-service">Service</label>
+              <select id="f-service" name="service">
+                <option>Driveway &amp; sidewalk cleaning (from $129)</option>
+                <option>House soft wash, vinyl/brick (from $249)</option>
+                <option>Deck &amp; fence restore (from $179)</option>
+                <option>Roof soft wash (from $399)</option>
+                <option>Gutter brightening (from $99)</option>
+                <option>Commercial storefronts (custom quote)</option>
+              </select>
+            </div>
+            <div class="x-field">
+              <label for="f-size">Approximate size</label>
+              <input id="f-size" name="size" type="text" placeholder="e.g. 2-car driveway, 1,800 sq ft house" />
+            </div>
+            <div class="x-field">
+              <label for="f-date">Preferred date</label>
+              <input id="f-date" name="date" type="date" />
+            </div>
+            <div class="x-field x-field--wide">
+              <label for="f-notes">Notes</label>
+              <textarea id="f-notes" name="notes" placeholder="Stains, access, gate codes, anything we should know"></textarea>
+            </div>
+            <label class="x-check x-field--wide"><input id="f-text" name="text" type="checkbox" /> Text me updates</label>
+            <p class="x-error x-field--wide" id="f-error" hidden>Please add your name and phone so we can reach you.</p>
+            <button class="x-submit x-field--wide" type="button" id="f-submit">Request my free estimate</button>
+          </div>
+          <div class="x-thanks" id="quote-thanks" hidden tabindex="-1">
+            <h3>Thanks — request received.</h3>
+            <p>In a real business, we'd reply within 1 business day with a flat written quote.</p>
+          </div>
+          <p class="fineprint">Demo form — submissions are not sent anywhere.</p>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>Hours Mon–Sat 8am–6pm (placeholder) · <a class="link" href="mailto:hello@flintriverwash.example">hello@flintriverwash.example</a> (placeholder) · <a class="link" href="tel:+12295550142">(229) 555-0142</a> (placeholder)</p>
+        <p>Sample project — fictional business. Website by DC Lifestyle, Albany GA — <a class="link" href="mailto:dclifestyle.inc@gmail.com">dclifestyle.inc@gmail.com</a></p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <div class="x-sticky" aria-label="Quick actions">
+      <a class="x-sticky__call" href="tel:+12295550142">Call</a>
+      <a class="x-sticky__main" href="#quote">Free estimate</a>
+    </div>
+    <script src="hark.js"></script>
+    <script>
+      (function () {
+        var form = document.getElementById("quote-form");
+        var thanks = document.getElementById("quote-thanks");
+        var err = document.getElementById("f-error");
+        function submit() {
+          var name = document.getElementById("f-name").value.trim();
+          var phone = document.getElementById("f-phone").value.trim();
+          if (!name || !phone) {
+            err.hidden = false;
+            (name ? document.getElementById("f-phone") : document.getElementById("f-name")).focus();
+            return;
+          }
+          err.hidden = true;
+          form.hidden = true;
+          thanks.hidden = false;
+          thanks.focus();
+        }
+        document.getElementById("f-submit").addEventListener("click", submit);
+        form.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" && e.target.tagName === "INPUT" && e.target.type !== "checkbox") {
+            e.preventDefault();
+            submit();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

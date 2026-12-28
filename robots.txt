@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://dctrades22.github.io/sitemap.xml
+Disallow: /dc-lifestyle/p/
